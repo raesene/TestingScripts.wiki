@@ -1,6 +1,5 @@
 # SSL Auto analyzer
-
-This is a script designed to analyze the output of [sslyze](https://github.com/nabla-c0d3/sslyze) reports and provide a concise spreadsheet with some of the common issues highlighted.  It's very much in development at the moment, so I wouldn't 100% rely on it, but it should provide some useful information.
+```sslautoanalyzer.rb``` is a script designed to analyze the output of [sslyze](https://github.com/nabla-c0d3/sslyze) reports and provide a concise spreadsheet with some of the common issues highlighted.  It's very much in development at the moment, so I wouldn't 100% rely on it, but it should provide some useful information.
 
 The idea is that if you have a large number of SSL servers to review, manually assessing them all can be time consuming, so a summary view of the information presented could be useful.
 
