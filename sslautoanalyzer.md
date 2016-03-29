@@ -13,3 +13,7 @@ The analyzer can run on either a single file (specified with the ```-f``` switch
 The other switch on the script is ```-r``` which specifies the name for the report. sslautoanalyzer will overwrite where it finds an existing name, so be careful with that :smile: 
 
 The output of the script is divided into three tabs (Certificate issues, Cipher issues and Protocol Issues).  Where the check is a True/False, "bad" results are coded in red and "good" in green, for other checks data is provided.
+
+here's an example
+
+![example](http://i.imgur.com/DOXuAEs.png)
