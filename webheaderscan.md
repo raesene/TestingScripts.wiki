@@ -1,3 +1,5 @@
+# Web Header Scanner
+
 The goal of the ```web_header_scan.rb``` script is to check a set of web servers provided as input for some common security issues relating to their HTTP headers and provide a concise report about this in different formats, to ease analysis and reporting.
 
 ## Requirements
